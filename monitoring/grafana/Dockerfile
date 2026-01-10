@@ -1,4 +1,4 @@
-FROM grafana/grafana:12.2.1
+FROM grafana/grafana:12.4.0-react19
 
 WORKDIR /etc/grafana
 
