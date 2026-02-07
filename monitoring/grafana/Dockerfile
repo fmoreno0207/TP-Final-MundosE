@@ -1,4 +1,4 @@
-FROM grafana/grafana:12.2.1
+FROM grafana/grafana:12.4.0-21693836646
 
 WORKDIR /etc/grafana
 
